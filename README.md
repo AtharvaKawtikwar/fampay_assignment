@@ -24,7 +24,7 @@ This project transforms daily stock price data into monthly summaries and calcul
 
 2. Run the script:
    ```bash
-   python solution.py
+   python solutions.py
 
 
 ## Practical Assumptions & Design Choices
