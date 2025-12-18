@@ -3,7 +3,7 @@
 This project transforms daily stock price data into monthly summaries and calculates key technical indicators (SMA and EMA) for analysis. It was built as part of the data engineering assessment for FamPay.
 
 ## Project Structure
-- `solution.py`: The main script containing the logic for data loading, resampling, and processing.
+- `solutions.py`: The main script containing the logic for data loading, resampling, and processing.
 - `input_data.csv`: (Expected) The source dataset containing daily stock records.
 - `output_files/`: Directory where the processed CSV files are generated.
 
